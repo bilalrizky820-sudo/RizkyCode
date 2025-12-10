@@ -1,0 +1,2 @@
+# RizkyCode
+Syahrian Abdul Rizky
